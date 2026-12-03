@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Pentest Manager – Final Year Project",
+    "desc": "Developed a platform to manage penetration-testing projects and scopes, Nmap/NSE scanning, vulnerability findings and evidence, remediation tracking, retesting, and PDF report generation.",
+    "category": "cybersecurity"
+  },
+  {
+    "name": "DFIR – Windows 10 Memory Forensics",
+    "desc": "Investigated infected Windows memory dumps involving RATs and post-exploitation tools. Used Volatility 3 to inspect processes, network connections, suspicious memory regions, and malware artifacts.",
+    "category": "forensics"
+  },
+  {
+    "name": "Malware Analysis – RedLine Stealer",
+    "desc": "Conducted static and dynamic analysis of a RedLine Stealer sample in an isolated environment using Ghidra, ProcMon, RegShot, and Kali Linux.",
+    "category": "malware"
+  },
+  {
+    "name": "Vulnversity – TryHackMe",
+    "desc": "Performed a practical penetration test following PTES, covering reconnaissance, web vulnerability assessment, exploitation, and security analysis with Nmap, Nikto, OWASP ZAP, Nessus, and Metasploit.",
+    "category": "cybersecurity"
+  },
+  {
+    "name": "Security Audit – ISO 27001 & EBIOS RM",
+    "desc": "Defined an ISMS scope, identified critical assets, assessed risks using EBIOS RM, and prepared a Statement of Applicability (SoA).",
+    "category": "audit"
+  },
+  {
+    "name": "Live Football Scores – Android",
+    "desc": "Developed an Android application providing live football scores by integrating a REST API and Firebase services using Java and XML.",
+    "category": "development"
+  },
+  {
+    "name": "Library Management Application",
+    "desc": "Developed a C# desktop application with SQL Server to manage library books, members, and borrowing transactions.",
+    "category": "development"
+  },
+  {
+    "name": "Gym Website",
+    "desc": "Designed and developed a responsive gym website using HTML, CSS, JavaScript, and Bootstrap.",
+    "category": "development"
+  }
+]
